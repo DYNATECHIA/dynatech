@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="Christ-Beni Komba — Formateur informatique, coach professionnel et coach nutrition basé à Brazzaville, Congo."/>
+  <title>Christ-Beni Komba — Formations & Accompagnement</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300&display=swap" rel="stylesheet"/>
+
+  <!-- ✅ CSS EXTERNE lié ici -->
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<!-- ══ BARRE URGENCE ══ -->
+<div class="urgency-bar">
+  🔥 Places limitées pour les formations de juin 2026 —
+  <span>Réservez maintenant</span> avant qu'elles soient complètes !
+</div>
+
+<!-- ══ NAVIGATION ══ -->
+<nav id="nav">
+  <div class="nav-brand">
+    <!-- Remplace photo.jpg par ta vraie photo -->
+    <img class="nav-avatar" src="komba.jpeg" alt="Christ-Beni Komba"/>
+    <span class="nav-name">Christ-Beni <em>Komba</em></span>
+  </div>
+
+  <!-- Menu desktop -->
+  <ul>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#about">À propos</a></li>
+    <li><a href="#testimonials">Avis</a></li>
+    <li><a href="#contact">Contact</a></li>
+    <li><a href="inscription.html" class="nav-cta">S'inscrire</a></li>
+  </ul>
+
+  <!-- Burger mobile -->
+  <button class="nav-burger" id="burger" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- Menu mobile déroulant -->
+<div class="nav-mobile" id="nav-mobile">
+  <a href="#services">Services</a>
+  <a href="#about">À propos</a>
+  <a href="#testimonials">Avis clients</a>
+  <a href="#contact" class="nav-cta">Me contacter</a>
+</div>
+
+<!-- ══ HERO ══ -->
+<section id="hero">
+  <div class="hero-bg"></div>
+
+  <!-- Texte gauche -->
+  <div class="hero-left">
+    <div class="hero-chip">
+      <span></span>Disponible à Brazzaville &amp; En ligne
+    </div>
+    <p class="hero-eyebrow">Formateur · Coach · Accompagnateur</p>
+    <h1>
+      Christ-Beni<br/>
+      <span class="h1-line2">Komba</span>
+    </h1>
+    <p class="hero-slogan">« L'école ke bien, kisalu ke futaka ! »</p>
+    <p class="hero-desc">
+      Formez-vous. Progressez. Transformez votre vie.
+      Expert en informatique, accompagnement professionnel
+      et coaching nutrition-santé basé à Brazzaville.
+    </p>
+    <div class="hero-actions">
+      <a href="inscription.html" class="btn-fill">S'inscrire maintenant →</a>
+      <a href="#contact" class="btn-outline">Prendre RDV gratuitement</a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat">
+        <div class="num">5<sup>+</sup></div>
+        <div class="lbl">Ans d'expérience</div>
+      </div>
+      <div class="stat">
+        <div class="num">200<sup>+</sup></div>
+        <div class="lbl">Personnes formées</div>
+      </div>
+      <div class="stat">
+        <div class="num">3</div>
+        <div class="lbl">Domaines experts</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Photo droite -->
+  <div class="hero-right">
+    <div class="photo-wrap">
+      <div class="photo-accent"></div>
+      <!-- Remplace photo.jpg par ta vraie photo -->
+      <img class="photo-main" src="komba.jpeg" alt="Christ-Beni Komba"/>
+      <div class="badge top-left">
+        <span class="badge-icon">🎓</span>
+        <div class="badge-txt">
+          <strong>Formateur certifié</strong>
+          <small>Informatique &amp; Digital</small>
+        </div>
+      </div>
+      <div class="badge bot-right">
+        <span class="badge-icon">🥗</span>
+        <div class="badge-txt">
+          <strong>Coach Nutrition</strong>
+          <small>Santé &amp; Bien-être</small>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ SOCIAL PROOF BAR ══ -->
+<div class="social-proof rev">
+  <div class="sp-item">
+    <div class="sp-num">200+</div>
+    <div class="sp-txt">personnes formées avec succès</div>
+  </div>
+  <div class="sp-divider"></div>
+  <div class="sp-item">
+    <div class="sp-num">98%</div>
+    <div class="sp-txt">de satisfaction client</div>
+  </div>
+  <div class="sp-divider"></div>
+  <div class="sp-item">
+    <div class="sp-num">5+</div>
+    <div class="sp-txt">années d'expérience terrain</div>
+  </div>
+  <div class="sp-divider"></div>
+  <div class="sp-item">
+    <div class="sp-num">3</div>
+    <div class="sp-txt">domaines d'expertise reconnus</div>
+  </div>
+  <a href="#contact" class="btn-fill">Je commence maintenant →</a>
+</div>
+
+<!-- ══ SERVICES ══ -->
+<section id="services">
+  <div class="srv-head rev">
+    <div class="stag" style="justify-content:center">Ce que je propose</div>
+    <h2>Choisissez votre <span style="color:var(--orange)">transformation</span></h2>
+    <p>Chaque service est conçu pour produire des résultats concrets dans votre vie professionnelle ou personnelle.</p>
+  </div>
+  <div class="srv-grid">
+    <div class="srv-card rev" style="--ca:#FF5500;--ci:rgba(255,85,0,.1)">
+      <div class="srv-icon">💻</div>
+      <h3>Formations Informatiques</h3>
+      <p>Bureautique, création web, Excel avancé, réseaux, maintenance PC. Des compétences numériques immédiatement applicables.</p>
+      <a href="#contact" class="srv-link">Je m'inscris →</a>
+    </div>
+    <div class="srv-card rev" style="--ca:#FFB800;--ci:rgba(255,184,0,.1)">
+      <div class="srv-icon">🚀</div>
+      <h3>Accompagnement Pro</h3>
+      <p>Stratégie digitale, création d'entreprise, développement de compétences. Avancez avec un expert à vos côtés.</p>
+      <a href="#contact" class="srv-link">Je veux progresser →</a>
+    </div>
+    <div class="srv-card rev" style="--ca:#00C67A;--ci:rgba(0,198,122,.1)">
+      <div class="srv-icon">🥗</div>
+      <h3>Coaching Nutrition &amp; Santé</h3>
+      <p>Bilan alimentaire, plan personnalisé, conseils bien-être. Retrouvez énergie et vitalité durablement.</p>
+      <a href="#contact" class="srv-link">Je veux changer →</a>
+    </div>
+    <div class="srv-card rev" style="--ca:#FF5500;--ci:rgba(255,85,0,.1)">
+      <div class="srv-icon">🌐</div>
+      <h3>Création de Sites Web</h3>
+      <p>Sites vitrines, portfolios, pages de vente. Boostez votre visibilité en ligne et attirez vos clients.</p>
+      <a href="#contact" class="srv-link">Je veux un site →</a>
+    </div>
+    <div class="srv-card rev" style="--ca:#FFB800;--ci:rgba(255,184,0,.1)">
+      <div class="srv-icon">🎯</div>
+      <h3>Coaching Personnel</h3>
+      <p>Gestion du temps, productivité, confiance en soi. Devenez la meilleure version de vous-même.</p>
+      <a href="#contact" class="srv-link">Je me lance →</a>
+    </div>
+    <div class="srv-card rev" style="--ca:#00C67A;--ci:rgba(0,198,122,.1)">
+      <div class="srv-icon">📚</div>
+      <h3>Formations en Groupe</h3>
+      <p>Ateliers collectifs, séminaires, formations sur mesure en entreprise. Progressez ensemble, plus vite.</p>
+      <a href="#contact" class="srv-link">Organiser un atelier →</a>
+    </div>
+  </div>
+</section>
+
+<!-- ══ GARANTIE ══ -->
+<div class="garantie-strip rev">
+  <div class="garantie-icon">🛡️</div>
+  <div class="garantie-txt">
+    <h3>Résultats garantis ou je refais la session</h3>
+    <p>Je m'engage sur la qualité de chaque formation et séance de coaching. Si vous ne repartez pas avec des compétences concrètes et actionnables, je refais la session gratuitement. Zéro risque pour vous.</p>
+  </div>
+  <div class="garantie-cta">
+    <a href="#contact" class="btn-fill">J'en profite maintenant →</a>
+  </div>
+</div>
+
+<!-- ══ À PROPOS ══ -->
+<section id="about">
+  <div id="about-wrap">
+    <div class="about-img-col rev">
+      <div class="about-img-frame">
+        <!-- Remplace photo.jpg par ta vraie photo -->
+        <img src="komba.jpeg" alt="Christ-Beni Komba"/>
+      </div>
+      <div class="about-corner">
+        <div class="big">100%</div>
+        <div class="sm">Engagé</div>
+      </div>
+    </div>
+    <div class="about-txt rev">
+      <div class="stag">Qui suis-je ?</div>
+      <h2>Votre succès est <span style="color:var(--orange)">ma mission</span></h2>
+      <p>Je suis Christ-Beni Komba, formateur et coach basé à Brazzaville. Avec plusieurs années d'expérience terrain, j'ai accompagné des centaines d'étudiants, entrepreneurs et professionnels à transformer leurs compétences et leur vie.</p>
+      <p>Ma différence ? Je ne vous donne pas juste de la théorie. Chaque formation, chaque séance est ancrée dans votre réalité quotidienne en Afrique Centrale — pour des résultats concrets dès le lendemain.</p>
+      <p>Informatique, entrepreneuriat ou nutrition : choisissez votre domaine et je vous accompagne jusqu'au bout.</p>
+      <div class="tags">
+        <span class="tag">🖥️ Informatique</span>
+        <span class="tag">🌐 Web &amp; Digital</span>
+        <span class="tag">🥗 Nutrition</span>
+        <span class="tag">🎯 Coaching</span>
+        <span class="tag">📊 Bureautique</span>
+        <span class="tag">🚀 Entrepreneuriat</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ TÉMOIGNAGES ══ -->
+<section id="testimonials">
+  <div class="rev">
+    <div class="stag" style="justify-content:center">Ils ont osé — et ça a changé leur vie</div>
+    <h2>Des résultats <span style="color:var(--amber)">réels</span></h2>
+  </div>
+  <div class="testi-grid">
+
+    <!-- Témoignage 1 — Remplace client1.jpg par la vraie photo -->
+    <div class="testi rev">
+      <div class="stars">★★★★★</div>
+      <p class="testi-q">« Avant la formation Excel, je passais des heures sur des tâches simples. Maintenant je les fais en minutes. Christ-Beni m'a donné des compétences que j'utilise chaque jour. »</p>
+      <div class="testi-who">
+        <div class="testi-avatar-wrap">
+          <img src="client1.jpg" alt="Alphonse M." class="testi-photo" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/>
+          <div class="av" style="background:rgba(255,85,0,.2);color:var(--orange);display:none">AM</div>
+        </div>
+        <div>
+          <div class="testi-name">Alphonse M.</div>
+          <div class="testi-role">Comptable, Brazzaville</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Témoignage 2 — Remplace client2.jpg par la vraie photo -->
+    <div class="testi rev">
+      <div class="stars">★★★★★</div>
+      <p class="testi-q">« En 3 mois de coaching nutrition, j'ai perdu 8 kg et retrouvé une énergie que je n'avais plus depuis des années. Simple et adapté à notre mode de vie congolais. »</p>
+      <div class="testi-who">
+        <div class="testi-avatar-wrap">
+          <img src="client2.jpg" alt="Sandra C." class="testi-photo" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/>
+          <div class="av" style="background:rgba(0,198,122,.2);color:var(--green);display:none">SC</div>
+        </div>
+        <div>
+          <div class="testi-name">Sandra C.</div>
+          <div class="testi-role">Infirmière, Pointe-Noire</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Témoignage 3 — Remplace client3.jpg par la vraie photo -->
+    <div class="testi rev">
+      <div class="stars">★★★★★</div>
+      <p class="testi-q">« Mon site était en ligne en 2 semaines. Depuis, j'ai décroché 3 nouveaux clients grâce à ma présence en ligne. Meilleur investissement de l'année. »</p>
+      <div class="testi-who">
+        <div class="testi-avatar-wrap">
+          <img src="client3.jpg" alt="Joël N." class="testi-photo" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/>
+          <div class="av" style="background:rgba(255,184,0,.2);color:var(--amber);display:none">JN</div>
+        </div>
+        <div>
+          <div class="testi-name">Joël N.</div>
+          <div class="testi-role">Entrepreneur, Brazzaville</div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- ══ VIDÉO TÉMOIGNAGE ══
+       Quand tu as ta vidéo :
+       Option A (YouTube) : remplace YOUTUBE_ID par l'ID de ta vidéo
+       Option B (fichier) : décommente la balise <video> et mets ton fichier
+  -->
+  <div class="video-testi-wrap rev">
+    <div class="video-testi-label">
+      <span class="stag" style="justify-content:center;margin-bottom:.5rem">Témoignage vidéo</span>
+      <p>Regardez ce que disent nos apprenants</p>
+    </div>
+
+    <!-- Placeholder en attendant la vidéo -->
+
+  <!-- <div class="video-placeholder" id="video-placeholder">
+      <div class="vp-inner">
+        <div class="vp-icon">🎬</div>
+        <div class="vp-txt">
+          <strong>Vidéo de témoignage</strong>
+          <span>Bientôt disponible</span>
+        </div>
+      </div>
+    </div>-->
+
+    <!--
+    ══ OPTION A — YouTube (décommente quand tu as l'ID) ══
+    <div class="video-frame">
+      <iframe
+        src="https://www.youtube.com/embed/YOUTUBE_ID"
+        title="Témoignage Christ-Beni Komba"
+        frameborder="0"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+        allowfullscreen>
+      </iframe>
+    </div>
+
+    ══ OPTION B — Fichier vidéo direct (décommente si pas YouTube) ══
+    <div class="video-frame">
+      <video controls poster="photo.jpg">
+        <source src="temoignage.mp4" type="video/mp4"/>
+        Votre navigateur ne supporte pas la vidéo HTML5.
+      </video>
+    </div>
+    -->
+
+  </div>
+</section>
+
+<!-- ══ CTA CLOSING FORT ══ -->
+<section id="cta-band">
+  <div class="cta-tag">⏳ Offre limitée</div>
+  <h2>La seule mauvaise décision,<br/>c'est de <span style="color:var(--orange)">ne rien faire</span></h2>
+  <p class="cta-sub">
+    Chaque jour sans formation, sans coaching, sans site web, c'est une opportunité perdue.
+    Vos concurrents progressent. Vos objectifs attendent.
+    <strong style="color:var(--white)">C'est le moment d'agir.</strong>
+  </p>
+  <div class="cta-boxes">
+    <div class="cta-box"><span class="ico">⚡</span> Réponse sous 24h garantie</div>
+    <div class="cta-box"><span class="ico">🎁</span> 1ère consultation gratuite</div>
+    <div class="cta-box"><span class="ico">📍</span> Brazzaville &amp; En ligne</div>
+  </div>
+  <div class="cta-actions">
+    <a href="#contact" class="btn-big">Je veux commencer maintenant →</a>
+    <a href="tel:+242065881603" class="btn-big-ghost">📞 Appeler directement</a>
+  </div>
+  <p class="cta-reassure">
+    <span>✓</span> Sans engagement &nbsp;·&nbsp;
+    <span>✓</span> Première séance offerte &nbsp;·&nbsp;
+    <span>✓</span> Résultats garantis
+  </p>
+</section>
+
+<!-- ══ CONTACT ══ -->
+<section>
+  <div id="contact">
+    <div class="rev">
+      <div class="stag" style="justify-content:center">Passez à l'action</div>
+      <h2>Votre projet <span style="color:var(--orange)">commence ici</span></h2>
+      <p class="sub">
+        Remplissez ce formulaire — je vous réponds personnellement sous 24h
+        pour organiser votre première séance gratuite.
+      </p>
+    </div>
+
+    <!-- Cartes de contact -->
+    <div class="info-cards rev">
+      <div class="info-card">
+        <div class="info-icon">📞</div>
+        <div class="info-lbl">WhatsApp / Tél.</div>
+        <div class="info-val"><a href="tel:+242065881603">+242 06 588 16 03</a></div>
+      </div>
+      <div class="info-card">
+        <div class="info-icon">✉️</div>
+        <div class="info-lbl">Email</div>
+        <div class="info-val"><a href="mailto:kombachristbeni@gmail.com">kombachristbeni@gmail.com</a></div>
+      </div>
+      <div class="info-card">
+        <div class="info-icon">📍</div>
+        <div class="info-lbl">Localisation</div>
+        <div class="info-val">Brazzaville, Congo</div>
+      </div>
+    </div>
+
+    <!--
+      ✅ FORMULAIRE FORMSPREE
+      ÉTAPE : Va sur https://formspree.io
+      → Sign up avec kombachristbeni@gmail.com
+      → Crée un nouveau formulaire
+      → Copie ton URL (ex: https://formspree.io/f/xyzabcde)
+      → Remplace "VOTRE_CODE_FORMSPREE" ci-dessous par ce code
+    -->
+    <form
+      id="contact-form"
+      class="cf rev"
+      action="https://formspree.io/f/xrejyvzg"
+      method="POST"
+    >
+      <!-- Prénom -->
+      <div class="fg">
+        <label>Prénom <span class="req">*</span></label>
+        <input type="text" name="prenom" placeholder="Marie" required/>
+        <span class="err-msg">Veuillez renseigner votre prénom.</span>
+      </div>
+
+      <!-- Nom -->
+      <div class="fg">
+        <label>Nom <span class="req">*</span></label>
+        <input type="text" name="nom" placeholder="Nguesso" required/>
+        <span class="err-msg">Veuillez renseigner votre nom.</span>
+      </div>
+
+      <!-- Email -->
+      <div class="fg">
+        <label>Email <span class="req">*</span></label>
+        <input type="email" name="email" placeholder="vous@email.com" required/>
+        <span class="err-msg">Veuillez entrer un email valide.</span>
+      </div>
+
+      <!-- Téléphone -->
+      <div class="fg">
+        <label>Téléphone / WhatsApp</label>
+        <input type="tel" name="telephone" placeholder="+242 06 …"/>
+      </div>
+
+      <!-- Service -->
+      <div class="fg full">
+        <label>Service souhaité <span class="req">*</span></label>
+        <select name="service" required>
+          <option value="">— Quel service vous intéresse ? —</option>
+          <option>Formation Informatique</option>
+          <option>Accompagnement Professionnel</option>
+          <option>Coaching Nutrition &amp; Santé</option>
+          <option>Création de Site Web</option>
+          <option>Coaching Personnel</option>
+          <option>Formation en Groupe</option>
+          <option>Autre</option>
+        </select>
+        <span class="err-msg">Veuillez choisir un service.</span>
+      </div>
+
+      <!-- Message -->
+      <div class="fg full">
+        <label>Votre objectif <span class="req">*</span></label>
+        <textarea name="message" placeholder="Décrivez votre projet ou ce que vous souhaitez accomplir…" required></textarea>
+        <span class="err-msg">Veuillez décrire votre objectif.</span>
+      </div>
+
+      <!-- Bouton envoi -->
+      <button type="submit" class="btn-send">
+        🚀 Envoyer — Je veux commencer !
+      </button>
+
+      <!-- Message succès -->
+      <div class="form-success">
+        ✅ Message envoyé avec succès !<br/>
+        <strong>Je vous réponds sous 24h.</strong> Merci de votre confiance !
+      </div>
+    </form>
+
+  </div>
+</section>
+
+<!-- ══ FOOTER ══ -->
+<footer>
+  <div class="fl">Christ-Beni <em>Komba</em></div>
+  <p>© 2025 — Brazzaville, Congo · Tous droits réservés</p>
+  <small>« L'école ke bien, kisalu ke futaka ! »</small>
+</footer>
+
+<!-- ✅ JS EXTERNE lié ici -->
+<script src="script.js"></script>
+</body>
+</html>
